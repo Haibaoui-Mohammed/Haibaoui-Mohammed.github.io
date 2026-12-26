@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Projects — Mohammed Haibaoui</title>
+<meta name="description" content="Coding projects and research experience by Mohammed Haibaoui: Arabic NLP, content-based image retrieval, reinforcement learning, and data science." />
+<meta name="author" content="Mohammed Haibaoui" />
+<meta name="theme-color" content="#4f46e5" />
+<meta name="color-scheme" content="light dark" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Projects — Mohammed Haibaoui" />
+<meta property="og:description" content="Coding projects and research experience by Mohammed Haibaoui: Arabic NLP, content-based image retrieval, reinforcement learning, and data science." />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='bold' fill='white' text-anchor='middle'%3EMH%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<!-- Theme manager: must load (blocking) before first paint on every page -->
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" aria-label="Home — Mohammed Haibaoui">
+      <img class="logo-photo" src="assets/profile.jpg" alt="Mohammed Haibaoui">
+      <span>Mohammed Haibaoui</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark / light mode"><svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.3 11.3 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.3-11.3 1.4-1.4"/></svg><svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+      <button class="icon-btn hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-header">
+    <div class="container">
+      <p class="section-label">Projects</p>
+      <h1>Code, experiments &amp; research</h1>
+      <p>Open-source coding projects, applied research experiments, and the work behind my publications.</p>
+    </div>
+  </div>
+
+  <section aria-labelledby="coding-title">
+    <div class="container animate">
+      <p class="section-label">Coding Projects</p>
+      <h2 class="section-title" id="coding-title">Things I build</h2>
+      <p class="section-sub">Reproducible Python projects around NLP, computer vision and data science. Links appear on each card as soon as the repository is public.</p>
+
+      <div class="filter-bar" data-target=".coding-card" role="group" aria-label="Filter coding projects by area">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="nlp" aria-pressed="false">NLP</button>
+        <button class="filter-btn" type="button" data-filter="cv" aria-pressed="false">Computer Vision</button>
+        <button class="filter-btn" type="button" data-filter="ds" aria-pressed="false">Data Science</button>
+        <button class="filter-btn" type="button" data-filter="tools" aria-pressed="false">Tools</button>
+      </div>
+      <p class="result-count" aria-live="polite"></p>
+
+      <div class="card-grid two">
+        <article class="card project-card coding-card" data-cat="nlp">
+          <div class="project-head"><h3>Arabic Fake-News Detection Toolkit</h3><span class="status status-active">Active</span></div>
+          <p class="meta">Python · scikit-learn · PyTorch</p>
+          <p>A reproducible pipeline for Arabic misinformation detection: Arabic-aware preprocessing, linguistic feature extraction, and model comparison with an RL-based feature selector on top.</p>
+          <div class="tag-row"><span class="tag">Arabic NLP</span><span class="tag">Reinforcement Learning</span><span class="tag">scikit-learn</span></div>
+          <div class="project-links"><a href="#">Code ↗</a><a href="publications.html">Paper ↗</a></div>
+        </article>
+        <article class="card project-card coding-card" data-cat="cv">
+          <div class="project-head">
+            <h3>Multi-Model Content-Based Image Retrieval System</h3>
+            <span class="status status-active">Completed</span>
+          </div>
+          <p class="meta">Python · PyTorch · CNNs · Deep Learning</p>
+          <p>A multi-model deep learning system for Content-Based Image Retrieval (CBIR), exploring different neural network architectures for visual feature extraction and image similarity search. The system compares learned image representations to retrieve visually similar images based on their content.</p>
+          <div class="tag-row">
+            <span class="tag">Computer Vision</span>
+            <span class="tag">CBIR</span>
+            <span class="tag">Transfer Learning</span>
+            <span class="tag">Feature Extraction</span>
+            <span class="tag">Image Retrieval</span>
+          </div>
+          <div class="project-links">
+            <a href="https://www.kaggle.com/code/mohammedhaibaoui/multi-model-cbir-system" target="_blank" rel="noopener noreferrer">Code ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="research-exp-title">
+    <div class="container animate">
+      <p class="section-label">Research Experience</p>
+      <h2 class="section-title" id="research-exp-title">Selected research work</h2>
+      <div class="card-grid two">
+        <article class="card">
+          <p class="meta">PhD Thesis · Ongoing</p>
+          <h3>Doctoral Research in Artificial Intelligence</h3>
+          <ul>
+            <li>Doctoral research across NLP, computer vision and data science.</li>
+            <li>Focus on Arabic NLP, retrieval, and robust, interpretable models.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Deep Learning</span><span class="tag">NLP</span><span class="tag">Computer Vision</span></div>
+        </article>
+        <article class="card">
+          <p class="meta">Lead Researcher · 2023 – 2024</p>
+          <h3>Arabic Fake-News Detection &amp; Named Entity Recognition</h3>
+          <ul>
+            <li>Fused heterogeneous linguistic features to capture lexical, syntactic, and stylistic signals in Arabic text.</li>
+            <li>Applied reinforcement learning for feature selection and swarm optimization for hyperparameter tuning.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">RL</span><span class="tag">Swarm Optimization</span><span class="tag">Arabic NLP</span></div>
+        </article>
+        <article class="card">
+          <p class="meta">Lead Author · 2025 – 2026</p>
+          <h3>Content-Based Image Retrieval: Comparative Studies</h3>
+          <ul>
+            <li>Systematically compared modern CBIR pipelines, from handcrafted descriptors to deep feature extractors.</li>
+            <li>Produced two peer-reviewed survey papers accepted at FET 2026 and the Intl. Conf. on Signal, Systems, and Computing for Next-Gen Automation.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Computer Vision</span><span class="tag">ResNet</span><span class="tag">Information Retrieval</span></div>
+        </article>
+        <article class="card">
+          <p class="meta">Certification · 2026</p>
+          <h3>IBM AI Engineering — Applied Labs</h3>
+          <ul>
+            <li>Completed the IBM AI Engineering specialization covering ML pipelines, deep learning, and model deployment.</li>
+            <li>Hands-on work with regression/classification, neural networks, and PyTorch/TensorFlow workflows.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">PyTorch</span><span class="tag">scikit-learn</span><span class="tag">MLOps</span></div>
+        </article>
+      </div>
+      <div class="note-box">
+        <strong>Code &amp; reproducibility:</strong> repositories are linked on each project card once public. If something is not yet public, feel free to email me for access.
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Mohammed Haibaoui</h4>
+        <p style="margin:0">PhD Student in AI — NLP, Computer Vision &amp; Data Science.<br />Adrar, Algeria.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <!-- Replace each href="#" with your real URL; empty links are hidden automatically -->
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Google Scholar</a></li>
+          <li><a href="#">ORCID</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-inner">
+      <span>© <span data-year>2026</span> Mohammed Haibaoui · Built with GitHub Pages</span>
+      <span>Last updated: 2026-12-26</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
